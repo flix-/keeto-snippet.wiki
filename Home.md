@@ -1,5 +1,5 @@
 # syslog-ng
-* unique id can be set on connection event and put into a 'program' context with the id set to ${SSH_USER_PORT}. However problems arise through timeouts (how do we know after which time a disconnect occurs?)
+* unique id can be set on connection event and put into a 'program' context with the id set to ${SSH_USER_PORT}. However problems arise through timeouts (how do we know after which time a disconnect occurs?). Try: Set session timeout to a very long time and make sure sessions end in between. Set disconnect timeout to 0 seconds so context will be destroyed. TODO: think about if uuid is really needed. 
 * SQL driver can be used but is inflexible with regards to sequences that are generated in the database and need to be used e.g. as a foreign key
 * the PID is not reliable as OpenSSH uses different processes during a session
 
