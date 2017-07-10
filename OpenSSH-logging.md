@@ -1,4 +1,4 @@
-`OpenSSH 6.2
+> OpenSSH 6.2
 ===========
 
 * AuthenticationMethods keyboard-interactive,publickey instead of AuthenticationMethods keyboard-interactive:pam,publickey
@@ -171,4 +171,3 @@ Disconnect-Success		: Received disconnect from 127.0.0.1 port 58496:11: disconne
 						: Disconnected from user keeto 127.0.0.1 port 58496
 Disconnect-Fail			: Connection closed by authenticating user keeto 127.0.0.1 port 58514 [preauth]
 
-`
